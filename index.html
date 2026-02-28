@@ -1,6 +1,77 @@
 <html>
 <body>
-  
+  <article class="weather-widget">
+  <section class="weather-highlight" aria-label="Current Weather in Florida">
+    <header>
+      <h2>Monday</h2>
+      <time datetime="2025-06-20">20 Jun 2025</time>
+      <div class="location-tag">
+        <img src="pin-icon.svg" alt="" aria-hidden="true" />
+        <span>Florida</span>
+      </div>
+    </header>
+
+    <div class="current-conditions">
+      <img src="sun-icon-large.svg" alt="Clear skies" class="weather-icon-large" />
+      <div class="temperature">
+        <span class="value">29</span>
+        <span class="unit">°C</span>
+      </div>
+      <p class="condition-text">Sunny</p>
+    </div>
+  </section>
+
+  <section class="weather-details" aria-label="Weather Forecast Details">
+    
+    <dl class="metrics-list">
+      <div class="metric-item">
+        <dt>Precipitation</dt>
+        <dd>0%</dd>
+      </div>
+      <div class="metric-item">
+        <dt>Humidity</dt>
+        <dd>42%</dd>
+      </div>
+      <div class="metric-item">
+        <dt>Wind</dt>
+        <dd>3 km/h</dd>
+      </div>
+    </dl>
+
+    <nav class="forecast-nav" aria-label="Upcoming Forecast">
+      <ul class="forecast-list">
+        <li class="forecast-day active" aria-current="true">
+          <img src="sun-icon.svg" alt="Sunny" />
+          <span class="day-name">Tue</span>
+          <span class="day-temp">30 °C</span>
+        </li>
+        <li class="forecast-day">
+          <img src="sun-cloud-icon.svg" alt="Partly cloudy" />
+          <span class="day-name">Wed</span>
+          <span class="day-temp">22 °C</span>
+        </li>
+        <li class="forecast-day">
+          <img src="rain-icon.svg" alt="Raining" />
+          <span class="day-name">Thu</span>
+          <span class="day-temp">06 °C</span>
+        </li>
+        <li class="forecast-day">
+          <img src="sun-icon.svg" alt="Sunny" />
+          <span class="day-name">Fri</span>
+          <span class="day-temp">26 °C</span>
+        </li>
+      </ul>
+    </nav>
+
+    <div class="location-controls">
+      <button type="button" class="btn-change-location">Change Location</button>
+      <div class="active-location">
+        <img src="pin-icon-large.svg" alt="" aria-hidden="true" />
+        <span class="city-name">Biarritz</span>
+      </div>
+    </div>
+  </section>
+</article>
 </body>
 
 </html>
